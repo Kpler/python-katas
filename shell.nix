@@ -9,9 +9,9 @@
 # Report issues on slack #tech-help-nixex
 let
   nixpkgs = builtins.fetchTarball {
-    name   = "nixos-24.11-20250513";
-    url    = "https://github.com/NixOS/nixpkgs/archive/a39ed32a651f.tar.gz";
-    sha256 = "16pw0f94nr3j91z0wm4ndjm44xfd238vcdkg07s2l74znkaavnwk";
+    name   = "nixos-26.11";
+    url    = "https://github.com/NixOS/nixpkgs/archive/refs/tags/26.11.tar.gz";
+    sha256 = "10nsp2fbam3imvd36mb2h47ma0ysj963z0ipgvyv0k18pl3r9hjg";
   };
   pkgs = import nixpkgs { };
 
